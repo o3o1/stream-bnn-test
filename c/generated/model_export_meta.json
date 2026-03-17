@@ -1,0 +1,26 @@
+{
+  "checkpoint": "checkpoints/deploy_streaming_segment.pt",
+  "calibration_mode": "streaming",
+  "calibration_dataset": "dataset/train.npz",
+  "calibration_input_root": "data",
+  "calibration_windows": 512,
+  "reference_seed": 38,
+  "reference_samples": 2000,
+  "real_reference_samples": 12000,
+  "reference_real_source": "data/test/mild obstructed/1.wav",
+  "norm_output_scale": 128,
+  "l1_weight_scale": 185.2021026611328,
+  "l1_act_scale": 41.34129627380362,
+  "l2_binary_scale": 0.034309882670640945,
+  "l2_out_scale": 127.0,
+  "l3_binary_scale": 0.03193064406514168,
+  "fc1_weight_scale": 756.6150512695312,
+  "fc1_act_scale": 105.26568064602411,
+  "fc2_weight_scale": 713.6643676757812,
+  "fc2_logit_scale": 192.92413114305205,
+  "calibration": {
+    "l1_target": 3.071988821029663,
+    "fc1_target": 1.2064710855484009,
+    "logit_target": 1.326946496963501
+  }
+}
